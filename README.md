@@ -48,12 +48,12 @@ We follow the weird request, the loose permission, and the line of code that doe
 
 <p align="center">
   <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=BEST+FINISH&amp;message=%234&amp;color=C4B5FD&amp;labelColor=0D1117&amp;style=for-the-badge" alt="BEST FINISH: #4" /></a>
-  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=CTF+FINISHES&amp;message=30&amp;color=67E8F9&amp;labelColor=0D1117&amp;style=for-the-badge" alt="CTF FINISHES: 30" /></a>
+  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=CTF+FINISHES&amp;message=31&amp;color=67E8F9&amp;labelColor=0D1117&amp;style=for-the-badge" alt="CTF FINISHES: 31" /></a>
   <a href="https://ctftime.org/team/447690"><img src="https://img.shields.io/static/v1?label=RATING&amp;message=298.820&amp;color=A8C8FF&amp;labelColor=0D1117&amp;style=for-the-badge" alt="RATING: 298.820" /></a>
 </p>
 
 <p align="center">
-  <a href="https://team-visored.vercel.app/upcoming.html"><img src="https://img.shields.io/static/v1?label=PLANNED+EVENTS&amp;message=5&amp;color=818CF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="PLANNED EVENTS: 5" /></a>
+  <a href="https://team-visored.vercel.app/upcoming.html"><img src="https://img.shields.io/static/v1?label=PLANNED+EVENTS&amp;message=4&amp;color=818CF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="PLANNED EVENTS: 4" /></a>
   <a href="https://ctftime.org/team/447690"><img src="https://img.shields.io/static/v1?label=MEMBERS&amp;message=7&amp;color=C4B5FD&amp;labelColor=0D1117&amp;style=for-the-badge" alt="MEMBERS: 7" /></a>
 </p>
 
