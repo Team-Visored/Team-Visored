@@ -53,7 +53,7 @@ We follow the weird request, the loose permission, and the line of code that doe
 </p>
 
 <p align="center">
-  <a href="https://team-visored.vercel.app/upcoming.html"><img src="https://img.shields.io/static/v1?label=PLANNED+EVENTS&amp;message=2&amp;color=818CF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="PLANNED EVENTS: 2" /></a>
+  <a href="https://team-visored.vercel.app/upcoming.html"><img src="https://img.shields.io/static/v1?label=PLANNED+EVENTS&amp;message=1&amp;color=818CF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="PLANNED EVENTS: 1" /></a>
   <a href="https://ctftime.org/team/447690"><img src="https://img.shields.io/static/v1?label=MEMBERS&amp;message=7&amp;color=C4B5FD&amp;labelColor=0D1117&amp;style=for-the-badge" alt="MEMBERS: 7" /></a>
 </p>
 
@@ -125,7 +125,7 @@ We follow the weird request, the loose permission, and the line of code that doe
 </table>
 
 <p align="center">
-  <sub>Source snapshot: 29 Dec 2026 (UTC). Rankings, results, and members synchronize from CTFtime; checks are scheduled every 15 minutes.</sub>
+  <sub>Source snapshot: 30 Dec 2026 (UTC). Rankings, results, and members synchronize from CTFtime; checks are scheduled every 15 minutes.</sub>
 </p>
 
 <p align="center"><sub>Some source data is temporarily unavailable; the feed retains its last available records.</sub></p>
