@@ -43,12 +43,12 @@ We follow the weird request, the loose permission, and the line of code that doe
 <p align="center">
   <a href="https://ctftime.org/team/447690"><img src="https://img.shields.io/static/v1?label=NEPAL&amp;message=%234&amp;color=A8C8FF&amp;labelColor=0D1117&amp;style=for-the-badge" alt="NEPAL: #4" /></a>
   <a href="https://ctftime.org/team/447690"><img src="https://img.shields.io/static/v1?label=WORLDWIDE&amp;message=%23232&amp;color=818CF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="WORLDWIDE: #232" /></a>
-  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=SEASON&amp;message=2026&amp;color=38BDF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="SEASON: 2026" /></a>
+  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=SEASON&amp;message=2027&amp;color=38BDF8&amp;labelColor=0D1117&amp;style=for-the-badge" alt="SEASON: 2027" /></a>
 </p>
 
 <p align="center">
-  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=BEST+FINISH&amp;message=%234&amp;color=C4B5FD&amp;labelColor=0D1117&amp;style=for-the-badge" alt="BEST FINISH: #4" /></a>
-  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=CTF+FINISHES&amp;message=33&amp;color=67E8F9&amp;labelColor=0D1117&amp;style=for-the-badge" alt="CTF FINISHES: 33" /></a>
+  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=BEST+FINISH&amp;message=Unranked&amp;color=C4B5FD&amp;labelColor=0D1117&amp;style=for-the-badge" alt="BEST FINISH: Unranked" /></a>
+  <a href="https://team-visored.vercel.app/achievements.html"><img src="https://img.shields.io/static/v1?label=CTF+FINISHES&amp;message=0&amp;color=67E8F9&amp;labelColor=0D1117&amp;style=for-the-badge" alt="CTF FINISHES: 0" /></a>
   <a href="https://ctftime.org/team/447690"><img src="https://img.shields.io/static/v1?label=RATING&amp;message=298.820&amp;color=A8C8FF&amp;labelColor=0D1117&amp;style=for-the-badge" alt="RATING: 298.820" /></a>
 </p>
 
@@ -59,13 +59,7 @@ We follow the weird request, the loose permission, and the line of code that doe
 
 ### Five strongest finishes
 
-| Record | Event | Global finish | CTF score | Rating points |
-|:------:|:------|:-------------:|----------:|--------------:|
-| **01** | [GaianSpace CTF 2026](https://ctftime.org/event/3354/) | **#4** | 9,131.00 | 31.250 |
-| **02** | [cruXipher 2026 - ATMoS &#x27;26, BITS Hyderabad](https://ctftime.org/event/3369/) | **#4** | 2,436.00 | 31.038 |
-| **03** | [RSTCON 2026 CTF](https://ctftime.org/event/3377/) | **#17** | 330.00 | 3.586 |
-| **04** | [Hackअस्त्र](https://ctftime.org/event/3270/) | **#18** | 5,057.00 | 15.411 |
-| **05** | [CSS CTF 2026: Return of Nexus](https://ctftime.org/event/3434/) | **#21** | 2,066.00 | 25.415 |
+No ranked finishes have been published for this season yet.
 
 <p align="center">
   <a href="https://team-visored.vercel.app/achievements.html"><strong>Explore the full archive ↗</strong></a>
@@ -125,7 +119,7 @@ We follow the weird request, the loose permission, and the line of code that doe
 </table>
 
 <p align="center">
-  <sub>Source snapshot: 31 Dec 2026 (UTC). Rankings, results, and members synchronize from CTFtime; checks are scheduled every 15 minutes.</sub>
+  <sub>Source snapshot: 01 Jan 2027 (UTC). Rankings, results, and members synchronize from CTFtime; checks are scheduled every 15 minutes.</sub>
 </p>
 
 <p align="center"><sub>Some source data is temporarily unavailable; the feed retains its last available records.</sub></p>
