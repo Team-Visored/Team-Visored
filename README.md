@@ -119,7 +119,7 @@ No ranked finishes have been published for this season yet.
 </table>
 
 <p align="center">
-  <sub>Source snapshot: 01 Jan 2027 (UTC). Rankings, results, and members synchronize from CTFtime; checks are scheduled every 15 minutes.</sub>
+  <sub>Source snapshot: 02 Jan 2027 (UTC). Rankings, results, and members synchronize from CTFtime; checks are scheduled every 15 minutes.</sub>
 </p>
 
 <p align="center"><sub>Some source data is temporarily unavailable; the feed retains its last available records.</sub></p>
